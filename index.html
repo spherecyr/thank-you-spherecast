@@ -135,7 +135,8 @@
     @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 
     /* ---------- sections ---------- */
-    section { padding: 64px 0; }
+    section.wrap { padding: 56px 24px; }
+    section.wrap + section.wrap { padding-top: 40px; }
     h2 {
       font-size: clamp(28px, 4.5vw, 40px);
       font-weight: 600;
@@ -146,7 +147,7 @@
     .lead { color: var(--muted); font-size: 18px; max-width: 60ch; }
 
     /* ---------- photo ---------- */
-    .photo-wrap { display: flex; justify-content: center; padding: 24px 0 40px; }
+    .photo-wrap { display: flex; justify-content: center; padding: 0; }
     .polaroid {
       background: #f4f1ea;
       padding: 16px 16px 20px;
@@ -318,7 +319,7 @@
     .pr .del { color: var(--red); }
 
     /* ---------- closing ---------- */
-    .closing { text-align: center; padding: 96px 24px 120px; }
+    .closing { text-align: center; padding: 80px 24px 120px; }
     .closing h2 { font-size: clamp(36px, 7vw, 72px); max-width: 16ch; margin: 0 auto 24px; }
     .btn {
       display: inline-flex;
